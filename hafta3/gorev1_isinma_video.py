@@ -54,4 +54,4 @@ def video_isle(giris_yolu, cikis_yolu):
 
 
 if __name__ == "__main__":
-    video_isle("medya/ornek_video.mp4", "ciktilar/cizimli_video.mp4")
+    video_isle("Medya/ornek_video.mp4", "ciktilar/cizimli_video.mp4")

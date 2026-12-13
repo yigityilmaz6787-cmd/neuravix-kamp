@@ -35,4 +35,4 @@ def resim_isle(giris_yolu, cikis_yolu):
 
 
 if __name__ == "__main__":
-    resim_isle("medya/ornek_resim.jpeg", "ciktilar/cizimli_resim.jpeg")
+    resim_isle("Medya/ornek_resim.jpeg", "ciktilar/cizimli_resim.jpeg")
