@@ -124,7 +124,7 @@ def video_serit_tespiti(
 
         if goster:
             cv2.imshow(pencere_adi, sonuc)
-            if cv2.waitKey(1) & 0xFF == ord("q"):
+            if cv2.waitKey(30) & 0xFF == ord("q"):
                 break
 
     cap.release()
