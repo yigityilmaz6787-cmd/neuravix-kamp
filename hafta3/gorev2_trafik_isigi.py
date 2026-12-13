@@ -2,21 +2,21 @@ import cv2
 import numpy as np
 
 
-def trafik_isigi_rengi_bul(img, min_piksel=50):
+def trafik_isigi_rengi_bul(img, min_piksel=50, min_parlaklik=190):
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 
     # Kirmizi HSV'de iki ucta yer aldigi icin iki ayri aralik tanimlanir
-    kirmizi_alt1 = np.array([0, 100, 100])
+    kirmizi_alt1 = np.array([0, 100, min_parlaklik])
     kirmizi_ust1 = np.array([10, 255, 255])
 
-    kirmizi_alt2 = np.array([170, 100, 100])
+    kirmizi_alt2 = np.array([170, 100, min_parlaklik])
     kirmizi_ust2 = np.array([179, 255, 255])
 
     # Sari ve Yesil icin HSV alt/ust sinirlari
-    sari_alt = np.array([15, 100, 100])
+    sari_alt = np.array([15, 100, min_parlaklik])
     sari_ust = np.array([35, 255, 255])
 
-    yesil_alt = np.array([40, 70, 70])
+    yesil_alt = np.array([40, 100, min_parlaklik])
     yesil_ust = np.array([90, 255, 255])
 
     # Maskelerin olusturulmasi
